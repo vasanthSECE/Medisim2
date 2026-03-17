@@ -12,8 +12,10 @@
   "type": "commonjs",
   "description": "",
   "dependencies": {
+    "@google/genai": "^1.45.0",
     "axios": "^1.13.6",
     "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
     "express": "^5.2.1"
   }
 }

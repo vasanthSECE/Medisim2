@@ -44,7 +44,7 @@ export default function ResultFeedback() {
                 lineHeight: 1.6
             }}>
                 <h3 style={{ fontSize: '1rem', marginBottom: '0.5rem', color: 'var(--primary)' }}>Explanation</h3>
-                <p style={{ margin: 0, color: 'var(--text-main)' }}>{explanation}</p>
+                <p style={{ margin: 0, color: 'var(--text-main)', whiteSpace: 'pre-wrap' }}>{explanation}</p>
             </div>
 
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center' }}>

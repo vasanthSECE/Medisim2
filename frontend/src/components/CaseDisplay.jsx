@@ -9,13 +9,20 @@ export default function CaseDisplay() {
 
     useEffect(() => {
         fetch('http://localhost:5000/api/generate_case')
-            .then(res => res.json())
+            .then(async res => {
+                const data = await res.json();
+                if (!res.ok) {
+                    throw new Error(data.error || 'Failed to fetch case');
+                }
+                return data;
+            })
             .then(data => {
                 setPatientCase(data);
                 setLoading(false);
             })
             .catch(err => {
-                console.error("Failed to fetch case", err);
+                console.error("Failed to fetch case:", err);
+                setPatientCase(null);
                 setLoading(false);
             });
     }, []);
